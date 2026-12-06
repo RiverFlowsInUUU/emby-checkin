@@ -1,0 +1,8 @@
+# 个人运行状态与配置，绝不入库
+daily_status.json
+config.local.yaml
+config.local.json
+*.local.*
+.env
+.DS_Store
+Thumbs.db
